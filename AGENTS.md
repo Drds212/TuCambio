@@ -39,3 +39,19 @@ Docs: https://docs.expo.dev/eas/index.md
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+
+## Memoria del proyecto y forma de trabajo
+
+Para mantener continuidad entre conversaciones y respetar la forma en que trabajamos en **TuCambio**:
+
+1. **Al iniciar una nueva conversación** (antes de proponer cambios o responder sobre el estado del proyecto):
+   - Lee `agentes/planificacion.md` y `agentes/documents/README.md` para conocer la hoja de ruta y el índice de sesiones.
+   - Lee al menos el reporte más reciente en `agentes/documents/` para saber exactamente qué se hizo, cómo se implementó y dónde nos quedamos.
+   - Si vas a intervenir código o retomar tareas pendientes, verifica también `git status -s` para detectar cambios locales sin commitear.
+2. **Forma de trabajo**:
+   - El desarrollo avanza **paso a paso** según las prioridades y el orden que define el usuario en `agentes/planificacion.md`. No ejecutes pasos futuros ni hagas refactors grandes fuera del alcance pedido sin acordarlo antes.
+   - Este proyecto usa `pnpm` (`pnpm-lock.yaml` presente). Para instalar dependencias compatibles con el SDK usa `npx expo install <package>`.
+   - Mantén la separación de responsabilidades en `src/` (`app/` solo rutas, `components/`, `hooks/`, `services/`, `types/`, `constants/`, `storage/`).
+3. **Al cerrar una tarea o sesión relevante**:
+   - Crea un reporte en `agentes/documents/` siguiendo `agentes/documents/_TEMPLATE.md` (`YYYY-MM-DD_NN_tema-corto.md`) con qué se hizo, cómo, decisiones, verificación real y pendientes.
+   - Agrega la fila correspondiente al inicio de la tabla en `agentes/documents/README.md` y actualiza `agentes/planificacion.md` si se completó o ajustó un paso.

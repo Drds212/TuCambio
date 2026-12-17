@@ -138,9 +138,9 @@ TuCambio/
 - [x] **Paso 6 (Usuario)**: Configuración oficial de Expo para exportar APK Android.
   - Identificador único configurado en [`app.json`](file:///c:/Users/Usuario/Documents/docs/dev/proyectos-con-js/app-tasa-de-cambio/TuCambio/app.json): `"package": "com.drds212.tucambio"`.
   - Configurado [`eas.json`](file:///c:/Users/Usuario/Documents/docs/dev/proyectos-con-js/app-tasa-de-cambio/TuCambio/eas.json) con perfil `preview` para generación directa de `.apk`.
-- [ ] **Paso 7: Selección de método oficial de Expo para compilar**:
-  - **Opción A (Oficial y recomendada - EAS Build)**: Iniciar sesión en Expo (con cuenta gratuita de GitHub en expo.dev) y compilar en la nube con `npx eas-cli@latest build -p android --profile preview`.
-  - **Opción B (Local sin cuenta - Expo CLI)**: Instalar Java JDK 17 y Android Studio/SDK localmente y compilar con `npx expo run:android`.
+- [x] **Paso 7 (Usuario)**: Selección de método oficial de Expo para compilar:
+  - **Opción A seleccionada (EAS Build en la nube)**: Seguir compilando los `.apk` en los servidores de Expo con `pnpm dlx eas-cli build -p android --profile preview` (ya vinculada con `extra.eas.projectId` en [`app.json`](file:///c:/Users/Usuario/Documents/docs/dev/proyectos-con-js/app-tasa-de-cambio/TuCambio/app.json)).
+  - **Opción B descartada (Compilación local)**: Se descarta por el peso de Android Studio/Android SDK en el equipo.
 
 
 
